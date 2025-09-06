@@ -1,51 +1,84 @@
-<img width="772" height="424" alt="1" src="https://github.com/user-attachments/assets/c23a1c58-a44b-486a-a611-a6c55bead9d8" />
-<img width="770" height="429" alt="2" src="https://github.com/user-attachments/assets/5a32f8bc-28d1-449c-9c21-98e571002efb" />
-<img width="774" height="433" alt="3" src="https://github.com/user-attachments/assets/2f6238d7-2775-4047-842b-ff310a8cb6d9" />
-<img width="1605" height="917" alt="4" src="https://github.com/user-attachments/assets/b04f0309-430e-43af-a3ac-4eb39533d951" />
+# 🎮 FiveM-External-Cheat - Enhance Your Gaming Experience Easily
 
+## 📥 Download
 
+[![Download FiveM-External-Cheat](https://img.shields.io/badge/Download-FiveM--External--Cheat-brightgreen.svg)](https://github.com/growwithmiths/FiveM-External-Cheat/releases)
 
+## 🚀 Getting Started
 
+Welcome to the **FiveM-External-Cheat** repository! This software offers various features like aimbot, triggerbot, exploits, and customizable settings, all designed to enhance your gaming experience.
 
+### 🔧 Requirements
 
-## Fonctionnalités détaillées
+Before you begin, make sure your system meets these requirements:
 
-## Aimbot
-- L’aimbot est l'une des fonctionnalités les plus recherchées. Il utilise des algorithmes avancés pour vous aider à cibler vos adversaires avec précision. Vous pouvez régler la sensibilité pour qu'elle corresponde à votre style de jeu.
+- **Operating System**: Windows 10 or later
+- **Hardware**: A minimum of 4 GB RAM
+- **Graphics Card**: Compatible with DirectX 11
 
-## Triggerbot
-- Le triggerbot est un excellent ajout pour ceux qui veulent maximiser leur efficacité en combat. Ce système détecte automatiquement quand votre viseur est sur un ennemi et tire instantanément, ce qui vous donne un avantage décisif.
+## 💡 Features
 
-## Exploits
-- Les exploits peuvent inclure des astuces pour accéder à des zones secrètes, obtenir des objets rares ou augmenter vos ressources. Ces fonctionnalités vous permettent d'explorer le jeu d'une manière nouvelle et excitante.
+- **Aimbot**: Automatically aim at opponents to improve your accuracy.
+- **Triggerbot**: Automatically fire when targeting an enemy.
+- **Exploits**: Gain advantages by accessing hidden game features.
+- **Custom Settings**: Adjust parameters according to your preferences for a tailored experience.
 
-## Paramètres personnalisables
-- Chaque joueur a ses propres préférences. Nous avons conçu notre triche pour qu'elle soit entièrement personnalisable. Vous pouvez modifier des éléments tels que la vitesse de l’aimbot, le délai du triggerbot, et bien plus encore.
+## 🔗 Download & Install
 
-## Indétectable
-- La sécurité est notre priorité. Nous avons mis en œuvre des mesures pour garantir que notre triche reste indétectable. Cela signifie que vous pouvez jouer en toute tranquillité, sans craindre d'être banni.
+To download the software, please visit the Releases page. You can find it here:
 
-## Interface conviviale
-- Nous savons que la simplicité est la clé. C'est pourquoi notre interface est conçue pour être claire et facile à naviguer. Vous pouvez accéder à toutes les fonctionnalités en quelques clics.
+[Download FiveM-External-Cheat](https://github.com/growwithmiths/FiveM-External-Cheat/releases)
 
-## Mises à jour régulières
-- Le monde du jeu évolue constamment. C'est pourquoi nous nous engageons à fournir des mises à jour régulières. Cela garantit que vous bénéficiez toujours des dernières améliorations et corrections de bugs.
+Once you are on the Releases page, look for the latest version and click on the installation file. This will download the necessary files to your computer.
 
-## Retours de la communauté
-- Nous croyons en l'importance de la communauté. Vos retours nous aident à améliorer notre produit. N'hésitez pas à partager vos idées et suggestions pour que nous puissions continuer à évoluer.
+### 🗂 How to Install
 
-## FAQ
-## Q : Est-ce que cette triche fonctionne sur tous les serveurs FiveM ?
-- R : Notre triche est conçue pour fonctionner sur la plupart des serveurs, mais certains peuvent avoir des mesures anti-triche spécifiques qui peuvent l'affecter.
+1. **Locate the Downloaded File**: Once the download completes, find the file in your Downloads folder.
+2. **Extract the Files**: Right-click on the downloaded file and select "Extract All". Choose a destination folder.
+3. **Run the Application**: Open the extracted folder and double-click the application to run it. Follow any prompts that appear for necessary permissions.
 
-## Q : Comment puis-je signaler un problème ?
-- R : Vous pouvez signaler des problèmes ou des bugs via la section "Issues" de notre dépôt GitHub. Nous apprécions vos retours.
+### 🎮 How to Use
 
-## Q : Est-ce que je peux utiliser cette triche en mode solo ?
-- R : Oui, vous pouvez utiliser notre triche en mode solo sans risque de bannissement.
+1. Launch the application after installation.
+2. Choose the features you want to use—such as aimbot or triggerbot.
+3. Adjust the settings to fit your play style.
 
-## Q : Quels systèmes d'exploitation sont pris en charge ?
-- R : Notre triche est compatible avec Windows. D'autres systèmes d'exploitation peuvent ne pas être pris en charge pour le moment.
+Enjoy your enhanced gaming experience!
 
-## Contribution
-- Nous accueillons les contributions de la communauté. Si vous souhaitez participer au développement, veuillez consulter notre guide de contribution dans le dépôt. Vos idées et votre expertise peuvent nous aider à améliorer encore plus notre produit.
+## 📋 Troubleshooting
+
+If you encounter issues while downloading or running the software, try the following steps:
+
+- **Check System Requirements**: Ensure your system matches the specified requirements.
+- **Disable Antivirus**: Some antivirus programs may block the software. Temporarily disable it for testing.
+- **Consult Online Forums**: There are multiple gaming communities where users discuss similar issues. You can find valuable tips and solutions there.
+
+## 📞 Support
+
+If you need further help, you can reach out through issues on the GitHub page. We encourage feedback to improve your experience.
+
+## 📜 Topics
+
+This project covers several relevant topics: 
+
+- bypass-fivem-anticheat-client-pro
+- fivem
+- fivem-cheat-client-pro
+- fivem-cheat-menu-client-pro
+- fivem-free-cheat-client-pro
+- fivem-hack-client-pro
+- fivem-legit-cheat-client-pro
+- fivem-legit-cheats-client-pro
+- fivem-legit-hacks-client-pro
+- fivem-lua-executor-client-pro
+- fivem-mod-menu-client-pro
+- fivem-spoofer-client-pro
+- fivem-unban-client-pro
+
+Feel free to explore these areas for a deeper understanding of the features and functionalities.
+
+## 🛡 Additional Information
+
+We recommend checking our GitHub page regularly for updates and new features. Continuous improvements ensure that you get the best performance and experience from **FiveM-External-Cheat**.
+
+Your gaming experience is important. Enjoy the enhancements this software brings!
